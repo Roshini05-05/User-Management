@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <body class="p-6 bg-white">
+        <h1 class="text-xl font-semibold mb-4">Create New User</h1>
+        <form action="/create" method="POST" class="space-y-4">
+            <input name="name" placeholder="Name" class="border p-2 w-full" required />
+            <input name="email" placeholder="Email" class="border p-2 w-full" required />
+            <input name="age" type="number" placeholder="Age" class="border p-2 w-full" required />
+            <button type="submit" class="bg-green-500 text-white px-4 py-2 rounded">Create</button>
+        </form>
+    </body>
+
+</body>
+
+</html>

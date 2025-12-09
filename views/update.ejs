@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <body class="p-6">
+ <h1 class="text-xl mb-4">Update User</h1>
+ <form action="/update/<%= user._id %>" method="POST" class="space-y-4">
+ <input name="name" value="<%= user.name %>" class="border p-2 w-full" />
+ <input name="email" value="<%= user.email %>" class="border p-2 w-full" />
+<input name="age" type="number" value="<%= user.age %>" class="border p-2 w-full" />
+ <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded">Update</button>
+ </form>
+</body>
+
+    
+</body>
+</html>
